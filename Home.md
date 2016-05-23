@@ -10,4 +10,4 @@ Welcome to the Colombo trainee wiki!
 
 # Seminar keys note
 
-+ Chia sẻ về làm giao diện [Mr Thạo](Mr Thao chia se cach lam giao dien) _23-05-2016_
++ [Chia sẻ về làm giao diện - Mr Thạo - _23-05-2016_ ](Mr-Thao-chia-se-cach-lam-giao-dien) 
