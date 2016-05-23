@@ -6,3 +6,8 @@ Welcome to the Colombo trainee wiki!
 
 
 # [Courses](Courses)
+
+
+# Seminar keys note
+
++ Chia sẻ về làm giao diện [Mr Thạo](Mr Thao chia se cach lam giao dien) _23-05-2016_
